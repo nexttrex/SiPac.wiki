@@ -10,7 +10,7 @@ A custom Theme is created using HTML Code in a PHP file and a seperate CSS file.
 
 ## Editing the Theme
 You can now change the html code in the function `get_layout()`, add/change a JavaScript function in `get_js_functions()` or change the css code in the file `conf/themes/<THEME-NAME>/chat.css`. 
-You can also uncomment optional functions to, for example, use a custom time format. 
+You can also uncomment optional functions to further customize the theme. For example you can use a custom time format by uncommenting and changing the function `get_post_date()`.
 
 ## Apply the Theme
 
