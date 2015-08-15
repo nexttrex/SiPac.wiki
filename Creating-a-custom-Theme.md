@@ -8,7 +8,9 @@ A custom Theme is created using HTML Code in a PHP file and a seperate CSS file.
 2. Rename `conf/themes/*<THEME-NAME>*/SiPacTheme_example.php` to `conf/themes/<THEME-NAME>/SiPacTheme_<THEME-NAME>.php` and open this file with an editor. 
 3. In Here you have to change the line `class SiPacTheme_example extends SiPacTheme` to `class SiPacTheme_<THEME_NAME> extends SiPacTheme`
 
-You can now change the html code in the function `get_layout()`, add/change a JavaScript function in `get_js_functions()` or change the css code in the file `conf/themes/<THEME-NAME>/chat.css`
+## Editing the Theme
+You can now change the html code in the function `get_layout()`, add/change a JavaScript function in `get_js_functions()` or change the css code in the file `conf/themes/<THEME-NAME>/chat.css`. 
+You can also uncomment optional functions to, for example, use a custom time format. 
 
 ## Apply the Theme
 
